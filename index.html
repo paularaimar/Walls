@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Walls — Página Oficial Fan</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #101820, #1f3b5a);
+      color: #ffffff;
+    }
+
+    header{
+      padding: 40px 16px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      margin:0;
+      font-size: 44px;
+    }
+
+    header p{
+      margin: 10px auto;
+      max-width: 900px;
+      line-height: 1.5;
+      opacity: 0.9;
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap: 12px;
+      margin-top: 18px;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#101820;
+      background: #ffffff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover{
+      filter: brightness(0.9);
+    }
+
+    main{
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 18px;
+    }
+
+    .section-title{
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .galeria{
+      display:flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 12px;
+    }
+
+    .foto{
+      width: 320px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform .2s;
+    }
+
+    .foto:hover{
+      transform: translateY(-6px);
+    }
+
+    .foto img{
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .foto .desc{
+      padding: 10px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .links a{
+      display:inline-block;
+      margin: 8px 8px 0 0;
+      color: #101820;
+      background: #ffd166;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer{
+      text-align:center;
+      padding: 18px;
+      opacity: 0.8;
+      font-size: 13px;
+    }
+
+    body {
+      animation: fadeIn 0.8s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-buttons{
+      margin-top: 14px;
+    }
+    .hero-buttons a{
+      display:inline-block;
+      margin: 8px 8px 0 0;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration:none;
+      font-weight:bold;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .hero-buttons a:hover{
+      filter: brightness(1.08);
+    }
+    hr.separador{
+      border: none;
+      height: 1px;
+      background: rgba(255,255,255,0.15);
+      margin: 18px auto 0;
+      max-width: 900px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🎤 Walls</h1>
+    <p>
+      Walls (Ginés Paredes Giménez) es un artista murciano que ha evolucionado
+      desde el freestyle hasta un estilo pop/rock urbano.
+    </p>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="discografia.html">Discografía</a>
+      <a href="trayectoria.html">Trayectoria</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2 class="section-title">📸 Galería</h2>
+
+      <div class="galeria">
+        <div class="foto">
+          <img src="walls1.jpg" alt="Walls foto 1">
+          <div class="desc">Portada de su ultimo álbum.</div>
+        </div>
+
+        <div class="foto">
+          <img src="walls2.jpg" alt="Walls foto 2">
+          <div class="desc">Imagen artística del cantante.</div>
+        </div>
+
+        <div class="foto">
+          <img src="walls3.jpg" alt="Walls foto 3">
+          <div class="desc">Walls en su último concierto.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">🎬 Video</h2>
+
+      <div style="display:flex; justify-content:center; margin-top:10px;">
+        <video width="800" controls style="border-radius:12px;">
+          <source src="video.mp4" type="video/mp4">
+          Tu navegador no soporta el video.
+        </video>
+      </div>
+
+    </section>
+
+<section class="card">
+  <h2 class="section-title">🎵 Escucha a Walls en Spotify</h2>
+
+  <iframe style="border-radius:12px" 
+  src="https://open.spotify.com/embed/artist/6tvDaHOPNWfkc9Q8IghqSR" 
+  width="100%" height="380" frameBorder="0" 
+  allowfullscreen="" 
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+  </iframe>
+</section>
+
+    <section class="card">
+      <h2 class="section-title">🔗 Enlaces oficiales</h2>
+      <div class="links">
+        <a href="https://www.instagram.com/wallsssssss/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://open.spotify.com/intl-es/artist/6tvDaHOPNWfkc9Q8IghqSR" target="_blank" rel="noopener noreferrer">Spotify</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Página creada en HTML • Proyecto Web Walls
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trayectoria - Walls</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #101820, #1f3b5a);
+  color:white;
+}
+
+header{
+  text-align:center;
+  padding:40px 20px 20px;
+}
+
+h1{
+  margin:0;
+  font-size:42px;
+}
+
+nav{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  text-decoration:none;
+  background:white;
+  color:#101820;
+  padding:10px 15px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+nav a:hover{
+  filter:brightness(0.9);
+}
+
+main{
+  max-width:900px;
+  margin:40px auto;
+  padding:20px;
+}
+
+.timeline{
+  position:relative;
+  margin-top:40px;
+  padding-left:50px;
+  border-left:3px solid #ffd166;
+}
+
+.evento{
+  margin-bottom:40px;
+  position:relative;
+}
+
+.evento {
+  transition: transform 0.3s ease, background 0.3s ease;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.evento:hover {
+  background: rgba(255,255,255,0.07);
+  transform: translateX(6px);
+}
+
+.evento::before{
+  content:"";
+  position:absolute;
+  left:-34px;
+  top:5px;
+  width:14px;
+  height:14px;
+  background:#ffd166;
+  border-radius:50%;
+}
+
+.fecha{
+  display:inline-block;
+  background:#ffd166;
+  color:#101820;
+  padding:4px 10px;
+  border-radius:20px;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.contenido{
+  margin-top:8px;
+  line-height:1.6;
+  opacity:0.9;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  opacity:0.8;
+}
+
+body {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📆 Trayectoria de Walls</h1>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="discografia.html">Discografía</a>
+    <a href="trayectoria.html">Trayectoria</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="timeline">
+
+  <div class="evento">
+    <div class="fecha">2017-2018</div>
+    <div class="contenido">
+      Comienza en el mundo del freestyle participando en competiciones regionales.
+      Empieza a ganar reconocimiento en la escena underground.
+    </div>
+  </div>
+
+  <div class="evento">
+    <div class="fecha">2019</div>
+    <div class="contenido">
+      Participa en eventos nacionales de batallas de gallos,
+      consolidando su nombre dentro del panorama urbano.
+    </div>
+  </div>
+
+  <div class="evento">
+    <div class="fecha">2020</div>
+    <div class="contenido">
+      Decide centrarse más en su carrera musical como artista,
+      alejándose progresivamente del freestyle competitivo.
+    </div>
+  </div>
+
+  <div class="evento">
+    <div class="fecha">2022</div>
+    <div class="contenido">
+      Lanza su primer álbum titulado "Los niños del parque",
+      marcando un punto de inflexión en su carrera.
+    </div>
+  </div>
+
+  <div class="evento">
+    <div class="fecha">2024</div>
+    <div class="contenido">
+      Publica "LUNA 18", mostrando una evolución en sonido,
+      estética y madurez artística.
+    </div>
+  </div>
+
+  <div class="evento">
+    <div class="fecha">Actualidad</div>
+    <div class="contenido">
+      Continúa creciendo como uno de los artistas emergentes
+      más destacados del panorama pop/urbano español.
+    </div>
+  </div>
+
+</div>
+
+</main>
+
+<footer>
+Proyecto Web Walls • Línea temporal ampliada
+</footer>
+
+</body>
+</html>
